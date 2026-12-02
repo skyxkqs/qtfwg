@@ -1,0 +1,33 @@
+# 其实版本授权网关 - Apache配置
+# 禁止访问敏感文件(含备份/密钥/锁文件/文档)
+<FilesMatch "\.(env|ini|log|sql|bak|old|swp|lock|key|pem|crt|md|txt|json|yml|yaml|dist|map|sh|ps1|b64)$">
+    Require all denied
+</FilesMatch>
+
+# 禁止访问config.php(含数据库密码/传输密钥)
+<Files "config.php">
+    Require all denied
+</Files>
+
+# 密钥目录绝对禁止访问/下载(兜底, 不受扩展名限制)
+<IfModule mod_authz_core.c>
+    <DirectoryMatch "^/keys(/|$)">
+        Require all denied
+    </DirectoryMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+    <FilesMatch "(^|/)(keys)(/|$)">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+</IfModule>
+
+# 禁止目录列表
+Options -Indexes
+
+# 默认字符集
+AddDefaultCharset UTF-8
+
+# PHP错误日志
+php_flag log_errors On
+php_flag display_errors Off

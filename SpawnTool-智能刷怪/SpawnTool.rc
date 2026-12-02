@@ -1,0 +1,28 @@
+﻿MAINICON ICON "app.ico"
+
+// VCL 皮肤资源：资源类型必须是 VCLSTYLE（不是 RCDATA），Cyan Night 与其他项目一致。
+// 用 cgrc.exe -c65001 SpawnTool.rc 重编 .res 后生效。
+STYLE_CYAN VCLSTYLE "styles\\CyanNight.vsf"
+
+// 版本信息（与 uMain.pas 的 APP_VER 成对升：V1.4 -> 1,4,0,0 / "1.4.0.0"）
+1 VERSIONINFO
+FILEVERSION 1,4,0,0
+PRODUCTVERSION 1,4,0,0
+FILEOS 0x40004L
+FILETYPE 0x1L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080404b0"
+    BEGIN
+      VALUE "FileDescription", "擎天智能 · LF 刷怪配置器"
+      VALUE "FileVersion", "1.4.0.0"
+      VALUE "ProductName", "擎天智能刷怪工具"
+      VALUE "ProductVersion", "1.4.0.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0804, 1200
+  END
+END

@@ -1,0 +1,116 @@
+# ============================================================
+# 擎天反挂项目 .gitignore
+# 目标：只跟踪源码与构建必需资源，排除编译产物、备份、密钥、运行期数据
+# ============================================================
+
+# ---------- Delphi / RAD Studio 编译产物 ----------
+# 中间文件目录（各项目自定义名，统一排除）
+__dcu/
+__dcu64/
+__dcu32/
+*.dcu
+*.dcpil
+*.identcache
+*.local
+*.stat
+*.skincfg
+*.dsk
+*.projdata
+
+# 可执行与动态库（一律不入库，靠源码编译）
+*.exe
+*.dll
+*.bpl
+*.bpi
+*.so
+*.dylib
+
+# 链接与调试辅助文件
+*.map
+*.drc
+*.tds
+*.ild
+*.ilc
+*.ilf
+*.ild
+*.exp
+*.lib
+*.pdb
+*.dbg
+
+# 缓存与临时
+*.~*
+*.tmp
+*.temp
+*.log
+thumbnails/
+
+# ---------- .res 例外说明 ----------
+# 绝大多数 .res 可由同目录 .rc 用 brcc32 重建，不入库；
+# 但以下两个无对应 .rc，删除会导致编译失败，必须入库：
+#   proj1-完整M2插件/qsqtfg.res
+#   proj10-挂机配套M2/qtzngj.res
+*.res
+*.RES
+!proj1-完整M2插件/qsqtfg.res
+!proj10-挂机配套M2/qtzngj.res
+
+# ---------- 备份 / 快照 ----------
+*.bak
+*.bak_*
+*.bak.*
+*.snapshot_*
+*.orig
+*~1~
+_bak_*/
+backup*/
+backup_legacy/
+archive/
+__history/
+_verify/
+_out*/
+
+# ---------- 密钥与证书（严禁入库）----------
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+*.jks
+keys/
+private.pem
+public.pem
+pubkey_cng.b64
+hkdf_root.key
+license_pub.key
+gateway_token.key
+client_token.key
+
+# ---------- PHP 网关运行期 ----------
+config.local.php
+installed.lock
+cache/
+*.sqlite
+*.db
+
+# ---------- 运行期数据与日志 ----------
+data/
+runtime/
+screenshots/
+*.log
+auth_debug.log
+signatures.dat
+JH0000.map
+m2_allow.txt
+RelayGateway.ini
+AntiCheatService.ini
+
+# ---------- 系统与编辑器 ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo

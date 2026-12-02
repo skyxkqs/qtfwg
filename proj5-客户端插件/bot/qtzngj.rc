@@ -1,0 +1,26 @@
+// VERSIONINFO for the bot-only DLL.
+// No AC_CONFIG resource here: this DLL contains the smart-bot module only.
+// Keep in sync with BOT_VERSION_TEXT in ZhiYuanBot.dpr.
+1 VERSIONINFO
+FILEVERSION 2,2,9,0
+PRODUCTVERSION 2,2,9,0
+FILEOS 0x40004L
+FILETYPE 0x2L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080404B0"
+    BEGIN
+      VALUE "FileDescription", "ZhiYuanBot smart bot (bot-only)"
+      VALUE "FileVersion", "2.2.9"
+      VALUE "InternalName", "qtzngj"
+      VALUE "OriginalFilename", "qtzngj.dll"
+      VALUE "ProductName", "ZhiYuanBot"
+      VALUE "ProductVersion", "2.2.9"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0804, 1200
+  END
+END

@@ -1,0 +1,31 @@
+// AC_CONFIG: RCDATA(10) placeholder config embedded into the template DLL.
+// The gateway (uPluginGenerator) overwrites this resource with the real
+// server IP / port / encrypt key / auth_token when packing the plugin.
+AC_CONFIG 10 "ac_config_default.json"
+
+// VERSIONINFO: gateway PackForm reads FileVersion via GetFileVersionInfo
+// to display the LOCAL template version before the MD5 check.
+// Keep in sync with PLUGIN_VERSION_TEXT (AntiCheatPlugMain.pas = '2.3.2-ctfix').
+1 VERSIONINFO
+FILEVERSION 2,3,2,0
+PRODUCTVERSION 2,3,2,0
+FILEOS 0x40004L
+FILETYPE 0x2L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080404B0"
+    BEGIN
+      VALUE "FileDescription", "QS AntiCheat client plugin"
+      VALUE "FileVersion", "2.3.2"
+      VALUE "InternalName", "AntiCheatPlug_template"
+      VALUE "OriginalFilename", "AntiCheatPlug_template.dll"
+      VALUE "ProductName", "QS AntiCheat"
+      VALUE "ProductVersion", "2.3.2"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0804, 1200
+  END
+END

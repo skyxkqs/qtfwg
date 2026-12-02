@@ -1,0 +1,35 @@
+MAINICON ICON "app.ico"
+
+// VCL Styles 鐨偆璧勬簮 (Cyan Night)
+// 璧勬簮绫诲瀷蹇呴』鏄?VCLSTYLE 鈥斺€?杩欐槸 Vcl.Styles.pas 閲?TStyleEngine.ResourceTypeName
+// 鐨勫€? TStyleManager.LoadFromResource 鎸夎繖涓被鍨嬫煡鎵?(涓嶆槸 RCDATA!)銆?
+// 璧勬簮鍚?STYLE_CYAN 鍙换鎰忓彇, 涓庣毊鑲ゅ唴閮ㄥ悕 "Cyan Night" 鏃犲叧銆?
+// 鐢?cgrc.exe -c65001 閲嶇紪 .res 鍚庣敓鏁堛€?
+STYLE_CYAN VCLSTYLE "styles\\CyanNight.vsf"
+
+// VERSIONINFO v2.2.1: 缃戝叧涓荤▼搴忕増鏈?鏂囦欢灞炴€у彲瑙?, 涓?GATEWAY_APP_VERSION_TEXT
+// (uConfig.pas) 淇濇寔鍚屾銆?
+1 VERSIONINFO
+FILEVERSION 2,3,1,0
+PRODUCTVERSION 2,3,1,0
+FILEOS 0x40004L
+FILETYPE 0x1L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080404B0"
+    BEGIN
+      VALUE "FileDescription", "QS AntiCheat Gateway Service"
+      VALUE "FileVersion", "2.3.1"
+      VALUE "InternalName", "AntiCheatService"
+      VALUE "OriginalFilename", "AntiCheatService.exe"
+      VALUE "ProductName", "QS AntiCheat"
+      VALUE "ProductVersion", "2.3.1"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0804, 1200
+  END
+END
+

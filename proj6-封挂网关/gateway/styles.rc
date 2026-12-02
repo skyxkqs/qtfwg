@@ -1,0 +1,8 @@
+Windows10Blue      RCDATA "styles\\Windows10Blue.vsf"
+Windows10SlateGray RCDATA "styles\\Windows10SlateGray.vsf"
+Windows10          RCDATA "styles\\Windows10.vsf"
+Light              RCDATA "styles\\Light.vsf"
+Silver             RCDATA "styles\\Silver.vsf"
+AquaGraphite       RCDATA "styles\\AquaGraphite.vsf"
+EmeraldLightSlate  RCDATA "styles\\EmeraldLightSlate.vsf"
+TabletLight        RCDATA "styles\\TabletLight.vsf"

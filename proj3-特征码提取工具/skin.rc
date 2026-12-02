@@ -1,0 +1,3 @@
+﻿// VCL Styles 皮肤资源 —— 类型必须是 VCLSTYLE (不是 RCDATA!)
+// 用 cgrc.exe -c65001 skin.rc 重编成 skin.res 后生效
+STYLE_CYAN VCLSTYLE "CyanNight.vsf"

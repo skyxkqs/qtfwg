@@ -1,0 +1,5 @@
+﻿// 命令混淆工具 资源脚本
+// 图标资源名必须是 MAINICON —— Vcl.Forms 初始化 Application.Icon 时执行
+// LoadIcon(MainInstance,'MAINICON'), 用数字名(如 1)取不到, 会导致
+// 标题栏/任务栏图标全空白。
+MAINICON ICON "app.ico"

@@ -1,0 +1,31 @@
+// 擎天网关中转配置器 资源脚本
+// 注意: 图标资源名必须是 MAINICON —— VCL(Vcl.Forms.pas) 初始化 Application.Icon 时
+//       执行 LoadIcon(MainInstance, 'MAINICON')，用数字名(如 1)或其它名字取不到，
+//       会导致标题栏/任务栏/托盘图标全空白(网关已踩过此坑)。
+MAINICON ICON "app.ico"
+
+// 版本信息 v1.2 (与 uRelayMain 的 RELAY_APP_VERSION_TEXT 同步维护)
+1 VERSIONINFO
+FILEVERSION 1,2,0,0
+PRODUCTVERSION 1,2,0,0
+FILEOS 0x40004L
+FILETYPE 0x1L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "080404B0"
+    BEGIN
+      VALUE "CompanyName",      "QingTian"
+      VALUE "FileDescription",  "QingTian Relay Gateway"
+      VALUE "FileVersion",      "1.2"
+      VALUE "InternalName",     "RelayGateway"
+      VALUE "OriginalFilename", "RelayGateway.exe"
+      VALUE "ProductName",      "QingTian Relay Gateway"
+      VALUE "ProductVersion",   "1.2"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x804, 1200
+  END
+END
